@@ -1,0 +1,33 @@
+# macOS ve editör dosyaları
+.DS_Store
+._*
+.vscode/
+.idea/
+~$*.docx
+~$*.xlsx
+
+# Python önbellek ve sanal ortamlar
+__pycache__/
+*.py[cod]
+*$py.class
+maya_ai_venv/
+.venv/
+venv/
+
+# Gizli anahtarlar / token dosyaları
+.env
+*.token
+*hf_token*
+
+# Rapor ve taslak belgeler (GitHub'a yüklenmeyecek)
+*.pdf
+*.docx
+*.doc
+
+# Harici depo (ayrı .git içerir)
+third_party/
+
+# 100 MB sınırını aşan Maya sahneleri ve ağır ara çıktılar
+maya_sahneleri_ve_modeller/rapor_sahnesi.ma
+maya_sahneleri_ve_modeller/final_test_sahnesi.ma
+maya_sahneleri_ve_modeller/uretilen_ciktilar/
