@@ -2,10 +2,7 @@
 
 Tek bir 2B görüntüden doğrudan Autodesk Maya 2026 sahnesi içine gerçek, düzenlenebilir ve topolojik açıdan incelenebilir 3B poligon modeller üreten hibrit Python eklentisi.
 
-> **Ankara Üniversitesi** · Eğitim Bilimleri Fakültesi · Bilgisayar ve Öğretim Teknolojileri Eğitimi (BÖTE)  
-> **Ders:** Eğitimde Modelleme ve Tasarım (BÖZ303) — 2026 Güz Dönemi  
-> **Ders Sorumlusu:** Dr. Dilek Doğan  
-> **Hazırlayan:** Furkan Solmaz (24040096)
+> **Hazırlayan:** Furkan Solmaz
 
 ## Mimari Özet
 
