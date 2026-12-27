@@ -36,9 +36,11 @@ Maya'nın gömülü Python ortamı ile yapay zekâ kütüphaneleri arasındaki s
     │   ├── generate_3d_ai.py              # Mod 3 (TripoSR) ve Mod 4 (bilateral + Taubin)
     │   └── generate_3d_cloud.py           # Mod 5 (TencentARC/InstantMesh gradio_client istemcisi)
     ├── test_gorselleri/                   # Değerlendirme amaçlı örnek girdi görselleri
-    └── maya_sahneleri_ve_modeller/        # Örnek OBJ/MTL ve doku çıktıları
+    └── maya_sahneleri_ve_modeller/
+        ├── rapor_sahnesi.zip          # 12 modelli final Maya sahnesi (rapor_sahnesi.ma)
+        └── uretilen_ciktilar/         # Final OBJ, JSON ve önizleme çıktıları (9 özgün geometri)
 
-> **Not:** Boyut ve harici depo ayrımı nedeniyle `third_party/TripoSR/`, `rapor_sahnesi.ma` (197 MB), `final_test_sahnesi.ma` (444 MB) ve `uretilen_ciktilar/` klasörü GitHub deposuna dahil edilmemiştir.
+> **Not:** 12 modelin tamamını içeren final sahne, GitHub 100 MB dosya sınırı nedeniyle `rapor_sahnesi.zip` (38 MB) olarak eklenmiştir; `third_party/TripoSR/`, ham `.ma` dosyaları ve ara deneme çıktıları hariç tutulmuştur. Mod 1–2 (`starbucks_mod1`, `manzara_mod2`) JSON verisinden Maya içinde üretildiğinden hazır 3B mesh hâlleri `rapor_sahnesi.zip` içindedir.
 
 ## Kurulum ve Çalıştırma
 
@@ -76,8 +78,10 @@ Maya 2026.3.3 (macOS Apple Silicon) Poly Count HUD okumasıyla doğrulanan **12 
 | `darwin2_mod3` (×2 Clay) | Mod 3 | 51.351 | 102.468 | 0 | Organik karakter |
 | `robot2_mod3` (×2 Clay) | Mod 3 | 41.449 | 82.772 | 0 | Stilize karakter |
 
-## Yapay Zekâ ve Veri Etik Notu
+## Telif Hakkı (Copyright)
 
-* Mod 1–4'te işlenen görseller cihaz dışına çıkmaz; Mod 5 bulut testlerinde kişisel veya hassas veri içeren görseller kullanılmamıştır.
-* `test_gorselleri/` altındaki görseller yalnızca eğitim ve akademik değerlendirme amacıyla kullanılmıştır.
-* Proje geliştirme ve raporlama sürecinde **Google Gemini** aracından teknik fikir alışverişi, taslak yapılandırma ve dil/biçim kontrolü amacıyla destek alınmış; tüm kod, test ve doğrulamalar proje sahibi tarafından gerçekleştirilmiştir.
+**Copyright © 2026 Furkan Solmaz. Tüm hakları saklıdır (All Rights Reserved).**
+
+Bu proje kapsamındaki eklenti kaynak kodları (`plugin/`, `engine/`), mimari tasarım ve dokümantasyon **Furkan Solmaz** tarafından geliştirilmiştir. Proje sahibinin yazılı izni olmadan kopyalanamaz, dağıtılamaz veya ticari amaçla kullanılamaz.
+
+*Projede yararlanılan üçüncü taraf açık kaynak kütüphane ve modellerin (OpenCV, Depth Anything V2, TripoSR, InstantMesh vb.) hakları ilgili geliştiricilerine aittir.*

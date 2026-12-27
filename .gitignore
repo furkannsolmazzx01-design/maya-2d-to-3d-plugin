@@ -1,3 +1,32 @@
+# Harici depo (ayrı .git içerir)
+third_party/
+
+# 100 MB sınırını aşan ham Maya sahneleri (final sahne rapor_sahnesi.zip olarak eklidir)
+maya_sahneleri_ve_modeller/rapor_sahnesi.ma
+maya_sahneleri_ve_modeller/final_test_sahnesi.ma
+
+# İlk deneme çıktıları (yerel diskte kalır, GitHub'a yüklenmez)
+maya_sahneleri_ve_modeller/logo.png
+maya_sahneleri_ve_modeller/logo_3D.mtl
+maya_sahneleri_ve_modeller/logo_3D.obj
+maya_sahneleri_ve_modeller/manzara_3D.mtl
+maya_sahneleri_ve_modeller/manzara_3D.obj
+maya_sahneleri_ve_modeller/obje_3D.mtl
+maya_sahneleri_ve_modeller/obje_3D.obj
+maya_sahneleri_ve_modeller/texture.png
+
+# Üretilen ara çıktılar: yalnızca final rapor modelleri dahil edilir
+maya_sahneleri_ve_modeller/uretilen_ciktilar/*
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/starbucks_3D_contour/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/manzara_3D_depth/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/walle_mod3_triposr/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/walle_mod4/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/walle_3D_triposr_hs/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/lego_mod4_triposr_hs/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/lego_mod5_cloud/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/darwin2_3D_triposr/
+!maya_sahneleri_ve_modeller/uretilen_ciktilar/robot2_3D_triposr/
+
 # macOS ve editör dosyaları
 .DS_Store
 ._*
@@ -23,11 +52,3 @@ venv/
 *.pdf
 *.docx
 *.doc
-
-# Harici depo (ayrı .git içerir)
-third_party/
-
-# 100 MB sınırını aşan Maya sahneleri ve ağır ara çıktılar
-maya_sahneleri_ve_modeller/rapor_sahnesi.ma
-maya_sahneleri_ve_modeller/final_test_sahnesi.ma
-maya_sahneleri_ve_modeller/uretilen_ciktilar/
