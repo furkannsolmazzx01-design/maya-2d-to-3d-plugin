@@ -85,3 +85,5 @@ Maya 2026.3.3 (macOS Apple Silicon) Poly Count HUD okumasıyla doğrulanan **12 
 Bu proje kapsamındaki eklenti kaynak kodları (`plugin/`, `engine/`), mimari tasarım ve dokümantasyon **Furkan Solmaz** tarafından geliştirilmiştir. Proje sahibinin yazılı izni olmadan kopyalanamaz, dağıtılamaz veya ticari amaçla kullanılamaz.
 
 *Projede yararlanılan üçüncü taraf açık kaynak kütüphane ve modellerin (OpenCV, Depth Anything V2, TripoSR, InstantMesh vb.) hakları ilgili geliştiricilerine aittir.*
+
+MIT Lisansı altında lisanslanmıştır.
